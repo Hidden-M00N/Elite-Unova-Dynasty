@@ -1,0 +1,3 @@
+# PLACEMENT PULSE Backend Dependencies
+# This backend is built purely with Python standard library modules (Python 3.10+ recommended).
+# No external PyPI packages are required to run or deploy `python -m backend.server`.
